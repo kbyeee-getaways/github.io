@@ -193,6 +193,12 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
   }
 }
 
+/* ─── SUBSCRIBE FORM ─── */
+.nl-form { text-align: left; }
+.nl-form label { display: block; font-size: .82rem; font-weight: 600; color: var(--ink-2); margin-bottom: 6px; }
+.nl-form input { width: 100%; box-sizing: border-box; padding: 11px 14px; margin-bottom: 14px; border: 1px solid #857885; border-radius: 8px; font: inherit; }
+.nl-form button { width: 100%; padding: 14px; border: 0; border-radius: 50px; background: var(--purple); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+
 /* ─── INQUIRY PAGE ─── */
 .inquiry-nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 5%; border-bottom: 1px solid var(--border); background: rgba(253,249,253,.95); backdrop-filter: blur(16px); position: sticky; top: 0; z-index: 100; margin-bottom: 52px; }
 .inquiry-nav img { height: 44px; width: auto; }

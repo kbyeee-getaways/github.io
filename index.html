@@ -489,7 +489,14 @@
       <div class="reveal">
         <h3 class="contact-col-heading">Join the Getaway Crew!</h3>
         <p class="body-sm" style="margin-bottom:10px;">Get travel inspo, exclusive deals, and travel tips delivered straight to your inbox.</p>
-        <div style="text-align: left" class="sender-form-field" data-sender-form-id="epYvVr"></div>
+        <form id="newsletterForm" class="nl-form">
+          <label for="nlName">First Name</label>
+          <input type="text" id="nlName" autocomplete="given-name" required>
+          <label for="nlEmail">Email</label>
+          <input type="email" id="nlEmail" autocomplete="email" required>
+          <button type="submit">Count Me In!</button>
+          <p id="nlStatus" role="status"></p>
+        </form>
       </div>    
     </div>
 </section>
@@ -648,6 +655,39 @@ if (carousel) {
     document.querySelectorAll('.reveal:not(.on)').forEach(el => el.classList.add('on'));
   }, 1500);
   }); // end DOMContentLoaded
+
+  //Subcribe Form - DIY
+  const nlForm = document.getElementById('newsletterForm');
+  const nlStatus = document.getElementById('nlStatus');
+  let nlSending = false;
+
+  nlForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (nlSending) return;
+    nlSending = true;
+    nlStatus.textContent = 'Signing you up...';
+    try {
+      const res = await fetch('https://travel-quiz-proxy.brandi-c5f.workers.dev/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email: document.getElementById('nlEmail').value.trim(),
+          firstname: document.getElementById('nlName').value.trim(),
+          lastname: '',
+          groupId: 'YOUR_NEWSLETTER_GROUP_ID'
+        })
+      });
+      const data = await res.json();
+      if (!data.success) throw new Error('Signup failed');
+      nlForm.reset();
+      nlStatus.textContent = "You're in! Welcome to the Getaway Crew.";
+    } catch (err) {
+      nlStatus.textContent = 'Something went wrong. Please try again.';
+    } finally {
+      nlSending = false;
+    }
+  });
+
 </script>
 
 </body>
