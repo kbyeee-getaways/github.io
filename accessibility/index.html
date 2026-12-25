@@ -108,26 +108,7 @@
   </p>
 </footer>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      const nav = document.getElementById('nav');
-      window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40), { passive: true });
-      const hamburger = document.getElementById('hamburger');
-      const mobileNav = document.getElementById('mobileNav');
-      hamburger.addEventListener('click', () => {
-        const open = mobileNav.classList.toggle('open');
-        hamburger.classList.toggle('open', open);
-        hamburger.setAttribute('aria-expanded', String(open));
-        document.body.style.overflow = open ? 'hidden' : '';
-      });
-      window.closeMobile = function() {
-        mobileNav.classList.remove('open');
-        hamburger.classList.remove('open');
-        hamburger.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
-      };
-    });
-  </script>
+<script src="/assets/js/menu.js"></script>
 
 </body>
 </html>
