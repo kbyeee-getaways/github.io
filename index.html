@@ -76,6 +76,7 @@
   </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAV -->
 <header id="nav">
@@ -105,408 +106,413 @@
   <a href="#contact" onclick="closeMobile()">Contact</a>
 </nav>
 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-inner">
-    <div class="hero-text">
-      <h1>Pack your bags.<br><em>Leave the rest to us.</em></h1>
-      <p class="body-lg">Custom travel planning built around you. Every detail handled from start to finish so you can just show up and enjoy the ride.</p>
-      <div class="hero-actions">
+<main id="main" tabindex="-1">
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Pack your bags.<br><em>Leave the rest to us.</em></h1>
+        <p class="body-lg">Custom travel planning built around you. Every detail handled from start to finish so you can just show up and enjoy the ride.</p>
+        <div class="hero-actions">
+          <a href="/plan" class="btn btn-white btn-lg arr" rel="noopener">Plan My Getaway!</a>
+        </div>
+        <div class="hero-trust">
+          <span class="hero-trust-stars">★★★★★</span>&nbsp;5-star rated by real travelers
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <img src="assets/images/hero-img.png" alt="Travelers enjoying the water on a Kbyeee Getaways trip" />
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div id="ticker">
+    <div class="ticker-window">
+      <div class="ticker-track" id="tickerTrack">
+        <ul class="ticker-list">
+          <li class="ticker-item"><span class="ticker-dot"></span>Solo Adventures</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Couples Vacations</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Group Getaways</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Cruises</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Destination Weddings</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Honeymoons</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Social Media Trips</li>
+        </ul>
+        <ul class="ticker-list" aria-hidden="true">
+          <li class="ticker-item"><span class="ticker-dot"></span>Solo Adventures</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Couples Vacations</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Group Getaways</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Cruises</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Destination Weddings</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Honeymoons</li>
+          <li class="ticker-item"><span class="ticker-dot"></span>Social Media Trips</li>
+        </ul>
+      </div>
+    </div>
+    <button type="button" class="ticker-btn" id="tickerBtn" aria-label="Pause banner">Pause</button>
+  </div>
+
+  <!-- MEET BRANDI -->
+  <section id="intro">
+    <div class="meet-section">
+      <div class="wrap">
+        <div class="meet-grid reveal">
+          <div class="intro-right">
+            <div class="photo-frame">
+              <img src="assets/images/beach.jpg" alt="Brandi, Travel Advisor" />
+            </div>
+          </div>
+          <div class="meet-text">
+            <span class="eyebrow">Meet Brandi</span>
+            <h2>Heeey! I'm Brandi.</h2>
+            <p class="body-lg">Travel has been part of my whole life. Road trips, travel sports, and the military were my foundation. When I became a travel advisor, it just made sense; although the perks didn't hurt either. What kept me here is the work itself. The research, the logistics, the details that make a trip actually come together... that is my jam!</p>
+            <p class="body-lg" style="margin-top:14px;">I take your vision, turn it into a real plan, and handle every detail so you can finally stop scrolling and start seeing the world. Let's turn <strong style="color:--purple-dk;">"one day"</strong> into <strong style="color:var(--green-dk);">TODAY.</strong></p>
+            <p class="body-lg" style="margin-top:14px;">I'd love to make your next getaway my favorite obsession.</p>
+            <div style="text-align:center;">
+              <img src="assets/images/signature.png" alt="Brandi, Travel Advisor" style="height:84px;width:auto;margin-top:20px;display:inline-block;"/>
+              <br/>
+              <a href="/plan" class="btn btn-purple arr" style="margin-top:16px;" rel="noopener">Plan My Getaway!</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Value prop -->
+    <div class="value-section">
+      <div class="wrap">
+        <div class="value-grid reveal">
+          <div class="value-text">
+            <span class="eyebrow">Why Kbyeee Getaways</span>
+            <h2>You Dream It. <br> We Plan It.</h2>
+            <p class="body-lg">Overwhelmed by the options? That is exactly what we are here for. Here is what you can expect when you work with us.</p>
+            <div class="value-img-wrap">
+              <img src="assets/images/value-img.png" alt="Resort pool lined with red umbrellas and palm trees" />
+            </div>
+          </div>
+          <div class="promise-list">
+            <div class="promise-item">
+              <span class="p-num">01</span>
+              <div><div class="p-label">Not sure where to start?</div><div class="p-desc">We help you figure out where to go, what fits your budget, and what experience you actually want.</div></div>
+            </div>
+            <div class="promise-item">
+              <span class="p-num">02</span>
+              <div><div class="p-label">No time to research?</div><div class="p-desc">We handle all the planning so you don't have to spend hours comparing flights, hotels, and activities.</div></div>
+            </div>
+            <div class="promise-item">
+              <span class="p-num">03</span>
+              <div><div class="p-label">Flexible payment options</div><div class="p-desc">Travel on your terms. We work with partners who offer payment plans so your trip doesn't wait on your wallet.</div></div>
+            </div>
+            <div class="promise-item">
+              <span class="p-num">04</span>
+              <div><div class="p-label">Support before, during and after</div><div class="p-desc">Questions on the road? We're here. It's not just about booking. It's a full experience.</div></div>
+            </div>
+            <div class="promise-item">
+              <span class="p-num">05</span>
+              <div><div class="p-label">Tips to protect your investment</div><div class="p-desc">Travel insurance, documentation advice, and everything that keeps your trip safe.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works">
+    <div class="wrap">
+      <span class="eyebrow">The Process</span>
+      <h2>Here's How It Works</h2>
+      <p class="body-lg hiw-intro">No guessing, no surprises. Here's exactly what happens from the moment you reach out to the moment you're packed and ready to go.</p>
+
+      <div class="hiw-steps">
+    <div class="hiw-step reveal">
+      <div class="hiw-num">1</div>
+      <div class="hiw-step-content">
+        <h3>Fill Out the Inquiry</h3>
+        <p>Tell us about your dream trip. Where you want to go, when, who's coming, and your budget. It's free and takes just a few minutes.</p>
+      </div>
+    </div>
+    <div class="hiw-step reveal">
+      <div class="hiw-num">2</div>
+      <div class="hiw-step-content">
+        <h3>1-on-1 Consultation</h3>
+        <p>We'll hop on a call to talk through your vision, answer your questions, and map out the right plan for you. No commitment at this stage. Just a real conversation.</p>
+      </div>
+    </div>
+    <div class="hiw-step reveal">
+      <div class="hiw-num">3</div>
+      <div class="hiw-step-content">
+        <h3>We Get to Work</h3>
+        <p>If you're ready to move forward, you'll receive a booking link to pay the research fee. Once that's in, we handle everything.</p>
+      </div>
+    </div>
+  </div>
+
+      <div class="hiw-note reveal">
+        <strong>Heads up:</strong> The research fee covers the time and expertise it takes to build your perfect itinerary. It's paid only after your consultation, so you always know exactly what you're getting before you commit.
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="services-header reveal">
+        <span class="eyebrow eyebrow-light">What We Offer</span>
+        <h2>Ready to Get Started?</h2>
+        <p>Two ways to work with Kbyeee Getaways. Both lead to a great trip.</p>
+      </div>
+
+      <div class="services-thumbs reveal">
+        <img src="assets/images/tropic.png" alt="Tropical beach getaway" />
+        <img src="assets/images/cruise.png" alt="Cruise vacation" />
+        <img src="assets/images/dream-pic.png" alt="Bali temple at sunset" />
+      </div>
+
+      <div class="services-grid">
+        <a href="/plan" class="service-card reveal" target="_blank" rel="noopener">
+          <h3>Custom Getaways</h3>
+          <p>Full-service travel planning built around your vision, budget, and style. Vacations, cruises, group trips, destination weddings and more. Start with a free inquiry and we'll take it from there.</p>
+          <span class="sc-cta">Start Your Inquiry</span>
+        </a>
+        <a href="https://traveljoy.com/bookings/9D1djVAGqm81bdurAkGBmPAX" class="service-card reveal" target="_blank" rel="noopener">
+          <h3>Posted Getaways</h3>
+          <p>Pre-packaged deals posted periodically on social media. If you saw a deal and want to check availability or book, this is the place. Spots are limited so don't wait.</p>
+          <span class="sc-cta">Check Availability</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+    <!-- PRICING -->
+  <section id="pricing">
+    <div class="wrap">
+      <span class="eyebrow">Investment</span>
+      <h2>Simple, Transparent Pricing.</h2>
+      <p class="body-lg" style="margin-top:10px;margin-bottom:40px;">Research fees vary based on the complexity of your trip and customizations. Here's what to expect.</p>
+
+      <div class="pricing-tabs">
+        <button type="button" class="pricing-tab active" aria-pressed="true" onclick="switchTab('vacation', event)">✈️ Vacation Packages</button>
+        <button type="button" class="pricing-tab" aria-pressed="false" onclick="switchTab('cruise', event)">🚢 Cruise Packages</button>
+      </div>
+
+      <div class="pricing-panel" id="tab-vacation">
+        <div class="pricing-card">
+          <div class="pricing-icon">✈️</div>
+          <h3 class="pricing-title">Vacation Packages</h3>
+          <p class="pricing-tagline">Your next escape, fully planned.</p>
+          <div class="pricing-price">Starting at <span>$50</span></div>
+          <ul class="pricing-list">
+            <li>1-on-1 Consultation</li>
+            <li>3 Curated travel options</li>
+            <li>Accommodations &amp; transportation</li>
+            <li>Complimentary revisions</li>
+            <li>Concierge support</li>
+            <li>Standard or custom itinerary</li>
+            <li>Flight pricing &amp; excursions available</li>
+            <li>Multi-destination options available</li>
+          </ul>
+          <p class="pricing-note">Pricing varies by customization.</p>
+        </div>
+      </div>
+
+      <div class="pricing-panel" id="tab-cruise" style="display:none;">
+        <div class="pricing-card">
+          <div class="pricing-icon">🚢</div>
+          <h3 class="pricing-title">Cruise Packages</h3>
+          <p class="pricing-tagline">Smooth sailing from start to finish.</p>
+          <div class="pricing-price">Starting at <span>$50</span></div>
+          <ul class="pricing-list">
+            <li>1-on-1 Consultation</li>         
+            <li>1-3 cruise line options</li>
+            <li>Complimentary revisions</li>
+            <li>Concierge support</li>
+            <li>Standard or custom itinerary</li>
+            <li>Pre/Post Cruise options available</li>
+          </ul>
+          <p class="pricing-note">Pricing varies by group size.</p>
+        </div>
+      </div>
+
+      <div class="pricing-cta">
+        <p>Not sure which package is right for you? Fill out the inquiry form and we'll figure it out together.</p>
+        <a href="/plan" class="btn btn-outline-green arr" rel="noopener">Start Your Inquiry</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="wrap">
+      <div class="t-head">
+        <span class="eyebrow">Client Love</span>
+        <h2>Real Travelers. <br> Real Results.</h2>
+        <div class="t-stars-row">★★★★★</div>
+      </div>
+    </div>
+    <div class="t-carousel-wrap">
+        <div class="t-carousel" id="tCarousel">
+          <div class="t-card">
+            <div class="t-card-stars">★★★★★</div>
+            <p class="t-quote">"My experience with Kbyeee Getaways was exceptional. She was warm, personable, and truly connected with my reasons for traveling while also making sure I understood all my options and guiding me with genuine care. Kbyeee Getaways gave me an excellent concierge-level experience that exceeded every expectation, and it will continue to be a trusted resource for all my travel needs. Thank you, Brandi! ✨"</p>
+            <div class="t-author"><div class="t-avatar">C</div><span class="t-name">Christina P.</span></div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-stars">★★★★★</div>
+            <p class="t-quote">"We had an amazing experience. This was the first trip I'd been on with a travel advisor and I'd do it again!"</p>
+            <div class="t-author"><div class="t-avatar">Z</div><span class="t-name">Zee Iree</span></div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-stars">★★★★★</div>
+            <p class="t-quote">"Booking a trip was seamless and easy. I was able to customize my experience as little or as much as I wanted, and the major details were handled with ease."</p>
+            <div class="t-author"><div class="t-avatar">A</div><span class="t-name">Alysia J.</span></div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-stars">★★★★★</div>
+            <p class="t-quote">"You will find lots of options available for adventure and exploration!"</p>
+            <div class="t-author"><div class="t-avatar">V</div><span class="t-name">Vandell J.</span></div>
+          </div>
+          <div class="t-card">
+            <div class="t-card-stars">★★★★★</div>
+            <p class="t-quote">"Definitely took away all the stressful part, so I could just relax and enjoy!!"</p>
+            <div class="t-author"><div class="t-avatar">A</div><span class="t-name">AJ W.</span></div>
+          </div>
+        </div>
+        <div class="t-arrow-row">
+          <button class="t-arrow" id="tPrev" aria-label="Previous review">&#8592;</button>
+          <button class="t-arrow" id="tNext" aria-label="Next review">&#8594;</button>
+        </div>
+      </div>
+      <div class="t-foot">
+        <a href="/review" class="btn btn-outline-green arr" rel="noopener">Leave a Review</a>
+      </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section id="cta-band">
+    <div class="wrap">
+      <div class="cta-band-text reveal">
+        <span class="eyebrow eyebrow-light">Let's Make It Happen</span>
+        <h2>Your Next Getaway Starts Here.</h2>
+        <p>Stop scrolling. Stop putting it off. Fill out the inquiry form and let's start building your perfect trip today.</p>
+      </div>
+      <div class="cta-band-action reveal">
         <a href="/plan" class="btn btn-white btn-lg arr" rel="noopener">Plan My Getaway!</a>
-      </div>
-      <div class="hero-trust">
-        <span class="hero-trust-stars">★★★★★</span>&nbsp;5-star rated by real travelers
+        <span class="cta-band-sub">Free to inquire. No commitment.</span>
       </div>
     </div>
-    <div class="hero-img-wrap">
-      <img src="assets/images/hero-img.png" alt="Travelers enjoying the water on a Kbyeee Getaways trip" />
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- TICKER -->
-<div id="ticker">
-  <div class="ticker-window">
-    <div class="ticker-track" id="tickerTrack">
-      <ul class="ticker-list">
-        <li class="ticker-item"><span class="ticker-dot"></span>Solo Adventures</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Couples Vacations</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Group Getaways</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Cruises</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Destination Weddings</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Honeymoons</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Social Media Trips</li>
-      </ul>
-      <ul class="ticker-list" aria-hidden="true">
-        <li class="ticker-item"><span class="ticker-dot"></span>Solo Adventures</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Couples Vacations</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Group Getaways</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Cruises</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Destination Weddings</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Honeymoons</li>
-        <li class="ticker-item"><span class="ticker-dot"></span>Social Media Trips</li>
-      </ul>
-    </div>
-  </div>
-  <button type="button" class="ticker-btn" id="tickerBtn" aria-label="Pause banner">Pause</button>
-</div>
-
-<!-- MEET BRANDI -->
-<section id="intro">
-  <div class="meet-section">
+  <!-- RESOURCES -->
+  <section id="resources">
     <div class="wrap">
-      <div class="meet-grid reveal">
-        <div class="intro-right">
-          <div class="photo-frame">
-            <img src="assets/images/beach.jpg" alt="Brandi, Travel Advisor" />
+      <span class="eyebrow">Before You Go</span>
+      <h2 style="color:var(--ink);margin-bottom:40px;">Self-Service Resources.</h2>
+      <div class="resources-grid">
+
+        <!-- DIY Booking Partners -->
+        <div class="reveal">
+          <h3 class="res-col-heading">DIY Booking Partners</h3>
+          <p class="body-sm" style="margin-bottom:20px;">Want to book on your own? These are our trusted partners.</p>
+          <div class="diy-grid">
+            <a href="https://v1.airfordable.com/referred?referrer=AFRC-698ON" class="diy-card" target="_blank" rel="noopener"><div class="di">✈️</div><span>Airfordable<br>Flight Plans</span></a>
+            <a href="https://www.virginvoyages.com/book/voyage-planner/find-a-voyage?cabins=1&currencyCode=USD&agentId=241617&agencyId=35653&bookingChannel=FMLINK" class="diy-card" target="_blank" rel="noopener"><div class="di">🚢</div><span>Virgin Voyages<br>Cruises</span></a>
+            <a href="https://www.getyourguide.com?partner_id=CVD4WXV&cmp=share_to_earn" class="diy-card" target="_blank" rel="noopener"><div class="di">🎒</div><span>GetYourGuide<br>Excursions</span></a>
+            <a href="https://www.viator.com/?pid=P00168200&uid=U00645008&mcid=58086&currency=USD" class="diy-card" target="_blank" rel="noopener"><div class="di">🗺️</div><span>Viator<br>Excursions</span></a>
+            <a href="https://kbyeeegetaways.goldentickets.com" class="diy-card" target="_blank" rel="noopener"><div class="di">🎟️</div><span>Golden Tickets<br>Events</span></a>
           </div>
         </div>
-        <div class="meet-text">
-          <span class="eyebrow">Meet Brandi</span>
-          <h2>Heeey! I'm Brandi.</h2>
-          <p class="body-lg">Travel has been part of my whole life. Road trips, travel sports, and the military were my foundation. When I became a travel advisor, it just made sense; although the perks didn't hurt either. What kept me here is the work itself. The research, the logistics, the details that make a trip actually come together... that is my jam!</p>
-          <p class="body-lg" style="margin-top:14px;">I take your vision, turn it into a real plan, and handle every detail so you can finally stop scrolling and start seeing the world. Let's turn <strong style="color:--purple-dk;">"one day"</strong> into <strong style="color:var(--green-dk);">TODAY.</strong></p>
-          <p class="body-lg" style="margin-top:14px;">I'd love to make your next getaway my favorite obsession.</p>
-          <div style="text-align:center;">
-            <img src="assets/images/signature.png" alt="Brandi, Travel Advisor" style="height:84px;width:auto;margin-top:20px;display:inline-block;"/>
-            <br/>
-            <a href="/plan" class="btn btn-purple arr" style="margin-top:16px;" rel="noopener">Plan My Getaway!</a>
+
+        <!-- Travel Resources -->
+        <div class="reveal">
+          <h3 class="res-col-heading">Travel Resources</h3>
+          <p class="body-sm" style="margin-bottom:20px;">Official links and tools straight from the source.</p>
+          <div class="res-links">
+            <a href="https://travel.state.gov/content/travel/en/passports.html" class="res-link" target="_blank" rel="noopener">
+              <div class="res-icon">📘</div>
+              <div class="res-label"><strong>Passport Information</strong><small>U.S. Department of State</small></div>
+              <span class="res-arrow">↗</span>
+            </a>
+            <a href="https://travel.state.gov/content/travel/en/us-visas.html" class="res-link" target="_blank" rel="noopener">
+              <div class="res-icon">🛂</div>
+              <div class="res-label"><strong>Visa Information</strong><small>U.S. Department of State</small></div>
+              <span class="res-arrow">↗</span>
+            </a>
+            <a href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" class="res-link" target="_blank" rel="noopener">
+              <div class="res-icon">🇬🇧</div>
+              <div class="res-label"><strong>UK Electronic Travel Auth (ETA)</strong><small>UK Government</small></div>
+              <span class="res-arrow">↗</span>
+            </a>
+            <a href="https://www.withfaye.com/quote/offer?utm_campaign=Brandi.Jefferson&utm_source=KbyeeeGetaways&utm_medium=bd-traveladvisors&utm_term=glinda" class="res-link" target="_blank" rel="noopener">
+              <div class="res-icon">🛡️</div>
+              <div class="res-label"><strong>Travel Insurance</strong><small>Free quote via Faye</small></div>
+              <span class="res-arrow">↗</span>
+            </a>
           </div>
         </div>
+
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- Value prop -->
-  <div class="value-section">
+  <!-- CONTACT -->
+  <section id="contact">
     <div class="wrap">
-      <div class="value-grid reveal">
-        <div class="value-text">
-          <span class="eyebrow">Why Kbyeee Getaways</span>
-          <h2>You Dream It. <br> We Plan It.</h2>
-          <p class="body-lg">Overwhelmed by the options? That is exactly what we are here for. Here is what you can expect when you work with us.</p>
-          <div class="value-img-wrap">
-            <img src="assets/images/value-img.png" alt="Travel destination" />
-          </div>
-        </div>
-        <div class="promise-list">
-          <div class="promise-item">
-            <span class="p-num">01</span>
-            <div><div class="p-label">Not sure where to start?</div><div class="p-desc">We help you figure out where to go, what fits your budget, and what experience you actually want.</div></div>
-          </div>
-          <div class="promise-item">
-            <span class="p-num">02</span>
-            <div><div class="p-label">No time to research?</div><div class="p-desc">We handle all the planning so you don't have to spend hours comparing flights, hotels, and activities.</div></div>
-          </div>
-          <div class="promise-item">
-            <span class="p-num">03</span>
-            <div><div class="p-label">Flexible payment options</div><div class="p-desc">Travel on your terms. We work with partners who offer payment plans so your trip doesn't wait on your wallet.</div></div>
-          </div>
-          <div class="promise-item">
-            <span class="p-num">04</span>
-            <div><div class="p-label">Support before, during and after</div><div class="p-desc">Questions on the road? We're here. It's not just about booking. It's a full experience.</div></div>
-          </div>
-          <div class="promise-item">
-            <span class="p-num">05</span>
-            <div><div class="p-label">Tips to protect your investment</div><div class="p-desc">Travel insurance, documentation advice, and everything that keeps your trip safe.</div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+      <span class="eyebrow">Get In Touch</span>
+      <h2 style="color:var(--ink);margin-bottom:40px;">Let's Connect.</h2>
 
-<!-- HOW IT WORKS -->
-<section id="how-it-works">
-  <div class="wrap">
-    <span class="eyebrow">The Process</span>
-    <h2>Here's How It Works</h2>
-    <p class="body-lg hiw-intro">No guessing, no surprises. Here's exactly what happens from the moment you reach out to the moment you're packed and ready to go.</p>
+      <div class="contact-grid">
 
-    <div class="hiw-steps">
-  <div class="hiw-step reveal">
-    <div class="hiw-num">1</div>
-    <div class="hiw-step-content">
-      <h3>Fill Out the Inquiry</h3>
-      <p>Tell us about your dream trip. Where you want to go, when, who's coming, and your budget. It's free and takes just a few minutes.</p>
-    </div>
-  </div>
-  <div class="hiw-step reveal">
-    <div class="hiw-num">2</div>
-    <div class="hiw-step-content">
-      <h3>1-on-1 Consultation</h3>
-      <p>We'll hop on a call to talk through your vision, answer your questions, and map out the right plan for you. No commitment at this stage. Just a real conversation.</p>
-    </div>
-  </div>
-  <div class="hiw-step reveal">
-    <div class="hiw-num">3</div>
-    <div class="hiw-step-content">
-      <h3>We Get to Work</h3>
-      <p>If you're ready to move forward, you'll receive a booking link to pay the research fee. Once that's in, we handle everything.</p>
-    </div>
-  </div>
-</div>
+        <!-- Questions -->
+        <div class="reveal">
+          <h3 class="contact-col-heading">Send Us a Message</h3>
+          <p class="body-sm" style="margin-bottom:24px;">Not quite ready to fill out the full inquiry? No problem. Send us a quick message and we'll get back to you during business hours.</p>
 
-    <div class="hiw-note reveal">
-      <strong>Heads up:</strong> The research fee covers the time and expertise it takes to build your perfect itinerary. It's paid only after your consultation, so you always know exactly what you're getting before you commit.
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section id="services">
-  <div class="wrap">
-    <div class="services-header reveal">
-      <span class="eyebrow eyebrow-light">What We Offer</span>
-      <h2>Ready to Get Started?</h2>
-      <p>Two ways to work with Kbyeee Getaways. Both lead to a great trip.</p>
-    </div>
-
-    <div class="services-thumbs reveal">
-      <img src="assets/images/tropic.png" alt="Tropical beach getaway" />
-      <img src="assets/images/cruise.png" alt="Cruise vacation" />
-      <img src="assets/images/dream-pic.png" alt="Bali temple at sunset" />
-    </div>
-
-    <div class="services-grid">
-      <a href="/plan" class="service-card reveal" target="_blank" rel="noopener">
-        <h3>Custom Getaways</h3>
-        <p>Full-service travel planning built around your vision, budget, and style. Vacations, cruises, group trips, destination weddings and more. Start with a free inquiry and we'll take it from there.</p>
-        <span class="sc-cta">Start Your Inquiry</span>
-      </a>
-      <a href="https://traveljoy.com/bookings/9D1djVAGqm81bdurAkGBmPAX" class="service-card reveal" target="_blank" rel="noopener">
-        <h3>Posted Getaways</h3>
-        <p>Pre-packaged deals posted periodically on social media. If you saw a deal and want to check availability or book, this is the place. Spots are limited so don't wait.</p>
-        <span class="sc-cta">Check Availability</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-  <!-- PRICING -->
-<section id="pricing">
-  <div class="wrap">
-    <span class="eyebrow">Investment</span>
-    <h2>Simple, Transparent Pricing.</h2>
-    <p class="body-lg" style="margin-top:10px;margin-bottom:40px;">Research fees vary based on the complexity of your trip and customizations. Here's what to expect.</p>
-
-    <div class="pricing-tabs">
-      <button class="pricing-tab active" onclick="switchTab('vacation', event)">✈️ Vacation Packages</button>
-      <button class="pricing-tab" onclick="switchTab('cruise', event)">🚢 Cruise Packages</button>
-    </div>
-
-    <div class="pricing-panel" id="tab-vacation">
-      <div class="pricing-card">
-        <div class="pricing-icon">✈️</div>
-        <h3 class="pricing-title">Vacation Packages</h3>
-        <p class="pricing-tagline">Your next escape, fully planned.</p>
-        <div class="pricing-price">Starting at <span>$50</span></div>
-        <ul class="pricing-list">
-          <li>1-on-1 Consultation</li>
-          <li>3 Curated travel options</li>
-          <li>Accommodations &amp; transportation</li>
-          <li>Complimentary revisions</li>
-          <li>Concierge support</li>
-          <li>Standard or custom itinerary</li>
-          <li>Flight pricing &amp; excursions available</li>
-          <li>Multi-destination options available</li>
-        </ul>
-        <p class="pricing-note">Pricing varies by customization.</p>
-      </div>
-    </div>
-
-    <div class="pricing-panel" id="tab-cruise" style="display:none;">
-      <div class="pricing-card">
-        <div class="pricing-icon">🚢</div>
-        <h3 class="pricing-title">Cruise Packages</h3>
-        <p class="pricing-tagline">Smooth sailing from start to finish.</p>
-        <div class="pricing-price">Starting at <span>$50</span></div>
-        <ul class="pricing-list">
-          <li>1-on-1 Consultation</li>         
-          <li>1-3 cruise line options</li>
-          <li>Complimentary revisions</li>
-          <li>Concierge support</li>
-          <li>Standard or custom itinerary</li>
-          <li>Pre/Post Cruise options available</li>
-        </ul>
-        <p class="pricing-note">Pricing varies by group size.</p>
-      </div>
-    </div>
-
-    <div class="pricing-cta">
-      <p>Not sure which package is right for you? Fill out the inquiry form and we'll figure it out together.</p>
-      <a href="/plan" class="btn btn-outline-green arr" rel="noopener">Start Your Inquiry</a>
-    </div>
-  </div>
-</section>
-
-<!-- TESTIMONIALS -->
-<section id="testimonials">
-  <div class="wrap">
-    <div class="t-head">
-      <span class="eyebrow">Client Love</span>
-      <h2>Real Travelers. <br> Real Results.</h2>
-      <div class="t-stars-row">★★★★★</div>
-    </div>
-  </div>
-  <div class="t-carousel-wrap">
-      <div class="t-carousel" id="tCarousel">
-        <div class="t-card">
-          <div class="t-card-stars">★★★★★</div>
-          <p class="t-quote">"My experience with Kbyeee Getaways was exceptional. She was warm, personable, and truly connected with my reasons for traveling while also making sure I understood all my options and guiding me with genuine care. Kbyeee Getaways gave me an excellent concierge-level experience that exceeded every expectation, and it will continue to be a trusted resource for all my travel needs. Thank you, Brandi! ✨"</p>
-          <div class="t-author"><div class="t-avatar">C</div><span class="t-name">Christina P.</span></div>
-        </div>
-        <div class="t-card">
-          <div class="t-card-stars">★★★★★</div>
-          <p class="t-quote">"We had an amazing experience. This was the first trip I'd been on with a travel advisor and I'd do it again!"</p>
-          <div class="t-author"><div class="t-avatar">Z</div><span class="t-name">Zee Iree</span></div>
-        </div>
-        <div class="t-card">
-          <div class="t-card-stars">★★★★★</div>
-          <p class="t-quote">"Booking a trip was seamless and easy. I was able to customize my experience as little or as much as I wanted, and the major details were handled with ease."</p>
-          <div class="t-author"><div class="t-avatar">A</div><span class="t-name">Alysia J.</span></div>
-        </div>
-        <div class="t-card">
-          <div class="t-card-stars">★★★★★</div>
-          <p class="t-quote">"You will find lots of options available for adventure and exploration!"</p>
-          <div class="t-author"><div class="t-avatar">V</div><span class="t-name">Vandell J.</span></div>
-        </div>
-        <div class="t-card">
-          <div class="t-card-stars">★★★★★</div>
-          <p class="t-quote">"Definitely took away all the stressful part, so I could just relax and enjoy!!"</p>
-          <div class="t-author"><div class="t-avatar">A</div><span class="t-name">AJ W.</span></div>
-        </div>
-      </div>
-      <div class="t-arrow-row">
-        <button class="t-arrow" id="tPrev" aria-label="Previous review">&#8592;</button>
-        <button class="t-arrow" id="tNext" aria-label="Next review">&#8594;</button>
-      </div>
-    </div>
-    <div class="t-foot">
-      <a href="/review" class="btn btn-outline-green arr" rel="noopener">Leave a Review</a>
-    </div>
-</section>
-
-<!-- CTA BAND -->
-<section id="cta-band" role="complementary">
-  <div class="wrap">
-    <div class="cta-band-text reveal">
-      <span class="eyebrow eyebrow-light">Let's Make It Happen</span>
-      <h2>Your Next Getaway Starts Here.</h2>
-      <p>Stop scrolling. Stop putting it off. Fill out the inquiry form and let's start building your perfect trip today.</p>
-    </div>
-    <div class="cta-band-action reveal">
-      <a href="/plan" class="btn btn-white btn-lg arr" rel="noopener">Plan My Getaway!</a>
-      <span class="cta-band-sub">Free to inquire. No commitment.</span>
-    </div>
-  </div>
-</section>
-
-<!-- RESOURCES -->
-<section id="resources">
-  <div class="wrap">
-    <span class="eyebrow">Before You Go</span>
-    <h2 style="color:var(--ink);margin-bottom:40px;">Self-Service Resources.</h2>
-    <div class="resources-grid">
-
-      <!-- DIY Booking Partners -->
-      <div class="reveal">
-        <h3 class="res-col-heading">DIY Booking Partners</h3>
-        <p class="body-sm" style="margin-bottom:20px;">Want to book on your own? These are our trusted partners.</p>
-        <div class="diy-grid">
-          <a href="https://v1.airfordable.com/referred?referrer=AFRC-698ON" class="diy-card" target="_blank" rel="noopener"><div class="di">✈️</div><span>Airfordable<br>Flight Plans</span></a>
-          <a href="https://www.virginvoyages.com/book/voyage-planner/find-a-voyage?cabins=1&currencyCode=USD&agentId=241617&agencyId=35653&bookingChannel=FMLINK" class="diy-card" target="_blank" rel="noopener"><div class="di">🚢</div><span>Virgin Voyages<br>Cruises</span></a>
-          <a href="https://www.getyourguide.com?partner_id=CVD4WXV&cmp=share_to_earn" class="diy-card" target="_blank" rel="noopener"><div class="di">🎒</div><span>GetYourGuide<br>Excursions</span></a>
-          <a href="https://www.viator.com/?pid=P00168200&uid=U00645008&mcid=58086&currency=USD" class="diy-card" target="_blank" rel="noopener"><div class="di">🗺️</div><span>Viator<br>Excursions</span></a>
-          <a href="https://kbyeeegetaways.goldentickets.com" class="diy-card" target="_blank" rel="noopener"><div class="di">🎟️</div><span>Golden Tickets<br>Events</span></a>
-        </div>
-      </div>
-
-      <!-- Travel Resources -->
-      <div class="reveal">
-        <h3 class="res-col-heading">Travel Resources</h3>
-        <p class="body-sm" style="margin-bottom:20px;">Official links and tools straight from the source.</p>
-        <div class="res-links">
-          <a href="https://travel.state.gov/content/travel/en/passports.html" class="res-link" target="_blank" rel="noopener">
-            <div class="res-icon">📘</div>
-            <div class="res-label"><strong>Passport Information</strong><small>U.S. Department of State</small></div>
-            <span class="res-arrow">↗</span>
-          </a>
-          <a href="https://travel.state.gov/content/travel/en/us-visas.html" class="res-link" target="_blank" rel="noopener">
-            <div class="res-icon">🛂</div>
-            <div class="res-label"><strong>Visa Information</strong><small>U.S. Department of State</small></div>
-            <span class="res-arrow">↗</span>
-          </a>
-          <a href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta" class="res-link" target="_blank" rel="noopener">
-            <div class="res-icon">🇬🇧</div>
-            <div class="res-label"><strong>UK Electronic Travel Auth (ETA)</strong><small>UK Government</small></div>
-            <span class="res-arrow">↗</span>
-          </a>
-          <a href="https://www.withfaye.com/quote/offer?utm_campaign=Brandi.Jefferson&utm_source=KbyeeeGetaways&utm_medium=bd-traveladvisors&utm_term=glinda" class="res-link" target="_blank" rel="noopener">
-            <div class="res-icon">🛡️</div>
-            <div class="res-label"><strong>Travel Insurance</strong><small>Free quote via Faye</small></div>
-            <span class="res-arrow">↗</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="wrap">
-    <span class="eyebrow">Get In Touch</span>
-    <h2 style="color:var(--ink);margin-bottom:40px;">Let's Connect.</h2>
-
-    <div class="contact-grid">
-
-      <!-- Questions -->
-      <div class="reveal">
-        <h3 class="contact-col-heading">Send Us a Message</h3>
-        <p class="body-sm" style="margin-bottom:24px;">Not quite ready to fill out the full inquiry? No problem. Send us a quick message and we'll get back to you during business hours.</p>
-
-        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-          <input type="hidden" name="access_key" value="877d06cb-2d69-4832-922a-c253893ff5c5"/>
-          <input type="hidden" name="subject" value="New message from Kbyeee Getaways website"/>
-          <input type="hidden" name="redirect" value="false"/>
-          <input type="checkbox" name="botcheck" style="display:none;"/>
-          <div class="cf-grid">
-            <div class="cf-field">
-              <label class="cf-label" for="cf-name">Your Name</label>
-              <input class="cf-input" type="text" id="cf-name" name="name" required/>
+          <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="877d06cb-2d69-4832-922a-c253893ff5c5"/>
+            <input type="hidden" name="subject" value="New message from Kbyeee Getaways website"/>
+            <input type="hidden" name="redirect" value="false"/>
+            <input type="checkbox" name="botcheck" style="display:none;"/>
+            <div class="cf-grid">
+              <div class="cf-field">
+                <label class="cf-label" for="cf-name">Your Name</label>
+                <input class="cf-input" type="text" id="cf-name" name="name" required/>
+              </div>
+              <div class="cf-field">
+                <label class="cf-label" for="cf-email">Your Email</label>
+                <input class="cf-input" type="email" id="cf-email" name="email" required/>
+              </div>
             </div>
-            <div class="cf-field">
-              <label class="cf-label" for="cf-email">Your Email</label>
-              <input class="cf-input" type="email" id="cf-email" name="email" required/>
+            <div class="cf-field" style="margin-top:14px;">
+              <label class="cf-label" for="cf-message">Your Question</label>
+              <textarea class="cf-input cf-textarea" id="cf-message" name="message" placeholder="Ask us anything..." required></textarea>
             </div>
-          </div>
-          <div class="cf-field" style="margin-top:14px;">
-            <label class="cf-label" for="cf-message">Your Question</label>
-            <textarea class="cf-input cf-textarea" id="cf-message" name="message" placeholder="Ask us anything..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-outline-green arr" style="margin-top:20px;display:block;margin-left:auto;margin-right:auto;">Send Message</button>
-        </form>
-        <p class="cf-success" id="cfSuccess" role="status">🎉 Message sent! We'll be in touch soon.</p>
-        <p class="cf-error" id="cfError" role="alert">Something went wrong. Please try again.</p>
-      </div>
+            <button type="submit" class="btn btn-outline-green arr" style="margin-top:20px;display:block;margin-left:auto;margin-right:auto;">Send Message</button>
+          </form>
+          <p class="cf-success" id="cfSuccess" role="status">🎉 Message sent! We'll be in touch soon.</p>
+          <p class="cf-error" id="cfError" role="alert">Something went wrong. Please try again.</p>
+        </div>
 
-      <!-- SUBSCRIBE -->
-      <div class="reveal">
-        <h3 class="contact-col-heading">Join the Getaway Crew!</h3>
-        <p class="body-sm" style="margin-bottom:10px;">Get travel inspo, exclusive deals, and travel tips delivered straight to your inbox.</p>
-        <form id="newsletterForm" class="nl-form">
-          <label class="cf-label" for="nlName">Your First Name</label>
-          <input type="text" id="nlName" autocomplete="given-name" required>
-          <label class="cf-label" for="nlEmail">Your Email</label>
-          <input type="email" id="nlEmail" autocomplete="email" required>
-          <button type="submit">Count Me In!</button>
-          <p id="nlStatus" role="status"></p>
-        </form>
-      </div>    
+        <!-- SUBSCRIBE -->
+        <div class="reveal">
+          <h3 class="contact-col-heading">Join the Getaway Crew!</h3>
+          <p class="body-sm" style="margin-bottom:10px;">Get travel inspo, exclusive deals, and travel tips delivered straight to your inbox.</p>
+          <form id="newsletterForm" class="nl-form">
+            <label class="cf-label" for="nlName">Your First Name</label>
+            <input type="text" id="nlName" autocomplete="given-name" required>
+            <label class="cf-label" for="nlEmail">Your Email</label>
+            <input type="email" id="nlEmail" autocomplete="email" required>
+            <button type="submit">Count Me In!</button>
+            <p id="nlStatus" role="status"></p>
+          </form>
+        </div>    
+      </div>
     </div>
-</section>
+  </section>
+</main>
+
   
 <!-- FOOTER -->
 <footer>
@@ -570,9 +576,13 @@
   // Pricing tabs
   window.switchTab = function(tab, e) {
     document.querySelectorAll('.pricing-panel').forEach(p => p.style.display = 'none');
-    document.querySelectorAll('.pricing-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.pricing-tab').forEach(t => {
+      t.classList.remove('active');
+      t.setAttribute('aria-pressed', 'false');
+    });
     document.getElementById('tab-' + tab).style.display = 'block';
-    e.target.classList.add('active');
+    e.currentTarget.classList.add('active');
+    e.currentTarget.setAttribute('aria-pressed', 'true');
   };
   
   // Testimonial carousel
@@ -600,25 +610,6 @@ if (carousel) {
   setTimeout(updateArrows, 500);
   window.addEventListener('resize', updateArrows);
 }
-  // Nav scroll shadow
-  const nav = document.getElementById('nav');
-  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40), { passive: true });
-
-  // Mobile menu
-  const hamburger = document.getElementById('hamburger');
-  const mobileNav = document.getElementById('mobileNav');
-  hamburger.addEventListener('click', () => {
-    const open = mobileNav.classList.toggle('open');
-    hamburger.classList.toggle('open', open);
-    hamburger.setAttribute('aria-expanded', String(open));
-    document.body.style.overflow = open ? 'hidden' : '';
-  });
-  window.closeMobile = function() {
-    mobileNav.classList.remove('open');
-    hamburger.classList.remove('open');
-    hamburger.setAttribute('aria-expanded', 'false');
-    document.body.style.overflow = '';
-  };
 
   // Scroll reveal with stagger
   const revealObs = new IntersectionObserver((entries) => {
@@ -707,6 +698,7 @@ if (carousel) {
   });
 
 </script>
+<script src="/assets/js/menu.js"></script>
 
 </body>
 </html>

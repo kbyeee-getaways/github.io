@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="../assets/css/style.css"/>
 </head>
 <body style="background: var(--purple-pale);">
+  <a class="skip-link" href="#main">Skip to content</a>
  
 <header id="nav">
   <div class="nav-inner">
@@ -41,7 +42,8 @@
   <a href="/#resources" onclick="closeMobile()">Resources</a>
   <a href="/#contact" onclick="closeMobile()">Contact</a>
 </nav>
- 
+
+<main id="main" tabindex="-1">
   <div class="inquiry-hero">
     <span class="eyebrow">Your Getaway Awaits</span>
     <h1>The Details, Please.</h1>
@@ -56,8 +58,8 @@
       Mon–Fri 12pm–6pm EST &nbsp;·&nbsp; Saturday by appointment
     </p> -->
   </div>
- 
-</div>
+ </main>
+
  <!-- FOOTER -->
 <footer>
   <div class="footer-logo"><img src="../assets/images/logo.png" alt="Kbyeee Getaways"/></div>
@@ -79,26 +81,7 @@
   </p>
 </footer>
 
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const nav = document.getElementById('nav');
-    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40), { passive: true });
-    const hamburger = document.getElementById('hamburger');
-    const mobileNav = document.getElementById('mobileNav');
-    hamburger.addEventListener('click', () => {
-      const open = mobileNav.classList.toggle('open');
-      hamburger.classList.toggle('open', open);
-      hamburger.setAttribute('aria-expanded', String(open));
-      document.body.style.overflow = open ? 'hidden' : '';
-    });
-    window.closeMobile = function() {
-      mobileNav.classList.remove('open');
-      hamburger.classList.remove('open');
-      hamburger.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
-    };
-  });
-</script>
+<script src="/assets/js/menu.js"></script>
   
 </body>
 </html>
