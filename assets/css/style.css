@@ -11,7 +11,7 @@
   --blue-lt:     #3aaad4;
   --ink:         #130d13;
   --ink-2:       #4a3f4a;
-  --ink-3:       #8a7e8a;
+  --ink-3:       #6b5f6f;
   --surface:     #ffffff;
   --bg:          #fdf9fd;
   --border:      rgba(160,40,160,.11);
@@ -76,6 +76,12 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
 .top-logo img {  height: 100px; width: auto; display: block; margin: 0 auto; }
 
 /* ─── QUIZ PAGE ─── */
+.quiz-fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.quiz-fieldset legend { padding: 0; }
+.quiz-option { position: relative; }
+.quiz-option input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.quiz-option:focus-within { outline: 3px solid #6b196b; outline-offset: 2px; }
+[tabindex="-1"]:focus { outline: none; }
 .quiz-body { min-height: 100vh; display: flex; flex-direction: column; }
 .quiz-page { max-width: 600px; margin: 0 auto; padding: 40px 20px 60px; width: 100%; flex: 1; }
 .quiz-intro { text-align: center; margin-bottom: 40px; }

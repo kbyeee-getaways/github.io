@@ -39,16 +39,20 @@
 
     <!-- Q1 -->
     <div class="quiz-card" data-q="0">
-      <h2>It's day one, you've arrived, and the whole trip is ahead of you. What's your vibe?</h2>
-      <div class="quiz-options">
-        <div class="quiz-option" data-instinct="chill" onclick="selectOption(this)"><span class="opt-letter">A</span>Find my spot, get comfortable, and let the day come to me</div>
-        <div class="quiz-option" data-instinct="celebrate" onclick="selectOption(this)"><span class="opt-letter">B</span>Get the group together and find out where the energy is</div>
-        <div class="quiz-option" data-instinct="experience" onclick="selectOption(this)"><span class="opt-letter">C</span>Looking for that moment that makes me realize this is exactly why I came</div>
-        <div class="quiz-option" data-instinct="explore" onclick="selectOption(this)"><span class="opt-letter">D</span>Figure out what's around and start exploring on my own terms</div>
-      </div>
+      <fieldset class="quiz-fieldset">
+        <legend>
+          <h2>It's day one, you've arrived, and the whole trip is ahead of you. What's your vibe?</h2>
+        </legend>
+        <div class="quiz-options">
+          <label class="quiz-option" data-instinct="chill"><input type="radio" name="q0" value="chill" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">A</span>Find my spot, get comfortable, and let the day come to me</label>
+          <label class="quiz-option" data-instinct="celebrate"><input type="radio" name="q0" value="celebrate" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">B</span>Get the group together and find out where the energy is</label>
+          <label class="quiz-option" data-instinct="experience"><input type="radio" name="q0" value="experience" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">C</span>Looking for that moment that makes me realize this is exactly why I came</label>
+          <label class="quiz-option" data-instinct="explore"><input type="radio" name="q0" value="explore" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">D</span>Figure out what's around and start exploring on my own terms</label>
+        </div>
+      </fieldset>
       <div class="quiz-nav">
-        <span></span>
-        <button class="quiz-btn-next" disabled onclick="nextQuestion()">Next →</button>
+        <button type="button" class="quiz-btn-back" onclick="prevQuestion()"><span aria-hidden="true">← </span>Back</button>
+        <button type="button" class="quiz-btn-next" disabled onclick="nextQuestion()">Next<span aria-hidden="true"> →</span></button>
       </div>
     </div>
 
@@ -56,14 +60,14 @@
     <div class="quiz-card" data-q="1">
       <h2>How do you feel about a travel itinerary?</h2>
       <div class="quiz-options">
-        <div class="quiz-option" data-instinct="experience" onclick="selectOption(this)"><span class="opt-letter">A</span>The more detailed the better, I don't want to miss a thing</div>
-        <div class="quiz-option" data-instinct="chill" onclick="selectOption(this)"><span class="opt-letter">B</span>I don't want one. I'll figure it out when I get there</div>
-        <div class="quiz-option" data-instinct="explore" onclick="selectOption(this)"><span class="opt-letter">C</span>A loose one is fine, I want room to wander and discover</div>
-        <div class="quiz-option" data-instinct="celebrate" onclick="selectOption(this)"><span class="opt-letter">D</span>Just tell me where everyone is going and I'm there</div>
+        <label class="quiz-option" data-instinct="experience"><input type="radio" name="q0" value="experience" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">A</span>The more detailed the better, I don't want to miss a thing</label>
+        <label class="quiz-option" data-instinct="chill"><input type="radio" name="q0" value="chill" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">B</span>I don't want one. I'll figure it out when I get there</label>
+        <label class="quiz-option" data-instinct="explore"><input type="radio" name="q0" value="explore" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">C</span>A loose one is fine, I want room to wander and discover</label>
+        <label class="quiz-option" data-instinct="celebrate"><input type="radio" name="q0" value="celebrate" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">D</span>Just tell me where everyone is going and I'm there</label>
       </div>
       <div class="quiz-nav">
-        <button class="quiz-btn-back" onclick="prevQuestion()">← Back</button>
-        <button class="quiz-btn-next" disabled onclick="nextQuestion()">Next →</button>
+        <button type="button" class="quiz-btn-back" onclick="prevQuestion()"><span aria-hidden="true">← </span>Back</button>
+        <button type="button" class="quiz-btn-next" disabled onclick="nextQuestion()">Next<span aria-hidden="true"> →</span></button>
       </div>
     </div>
 
@@ -71,14 +75,14 @@
     <div class="quiz-card" data-q="2">
       <h2>When you are booking a trip, where do you spend without thinking twice?</h2>
       <div class="quiz-options">
-        <div class="quiz-option" data-instinct="celebrate" onclick="selectOption(this)"><span class="opt-letter">A</span>Nights out, outfits, and making sure the group has a good time</div>
-        <div class="quiz-option" data-instinct="experience" onclick="selectOption(this)"><span class="opt-letter">B</span>Experiences, dinners, shows, activities worth paying for</div>
-        <div class="quiz-option" data-instinct="explore" onclick="selectOption(this)"><span class="opt-letter">C</span>Excursions and getting off the resort, that's where the memories are</div>
-        <div class="quiz-option" data-instinct="chill" onclick="selectOption(this)"><span class="opt-letter">D</span>Spa days, room upgrades, and anything that makes me feel taken care of</div>
+        <label class="quiz-option" data-instinct="celebrate"> <input type="radio" name="q0" value="celebrate" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">A</span>Nights out, outfits, and making sure the group has a good time</div>
+        <label class="quiz-option" data-instinct="experience"> <input type="radio" name="q0" value="experience" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">B</span>Experiences, dinners, shows, activities worth paying for</div>
+        <label class="quiz-option" data-instinct="explore"> <input type="radio" name="q0" value="explore" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">C</span>Excursions and getting off the resort, that's where the memories are</div>
+        <label class="quiz-option" data-instinct="chill"> <input type="radio" name="q0" value="chill" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">D</span>Spa days, room upgrades, and anything that makes me feel taken care of</div>
       </div>
       <div class="quiz-nav">
-        <button class="quiz-btn-back" onclick="prevQuestion()">← Back</button>
-        <button class="quiz-btn-next" disabled onclick="nextQuestion()">Next →</button>
+        <button type="button" class="quiz-btn-back" onclick="prevQuestion()"><span aria-hidden="true">← </span>Back</button>
+        <button type="button" class="quiz-btn-next" disabled onclick="nextQuestion()">Next<span aria-hidden="true"> →</span></button>
       </div>
     </div>
 
@@ -86,14 +90,14 @@
     <div class="quiz-card" data-q="3">
       <h2>Which of these would actually ruin your trip?</h2>
       <div class="quiz-options">
-        <div class="quiz-option" data-instinct="experience" onclick="selectOption(this)"><span class="opt-letter">A</span>Arriving and realizing the place does not live up to the hype</div>
-        <div class="quiz-option" data-instinct="celebrate" onclick="selectOption(this)"><span class="opt-letter">B</span>The whole trip feels like you are fighting to have a good time instead of just having one</div>
-        <div class="quiz-option" data-instinct="chill" onclick="selectOption(this)"><span class="opt-letter">C</span>Being on someone else's schedule with no downtime</div>
-        <div class="quiz-option" data-instinct="explore" onclick="selectOption(this)"><span class="opt-letter">D</span>Staying in one place the entire time with nothing new to see</div>
+        <label class="quiz-option" data-instinct="experience"><input type="radio" name="q0" value="experience" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">A</span>Arriving and realizing the place does not live up to the hype</label>
+        <label class="quiz-option" data-instinct="celebrate"><input type="radio" name="q0" value="celebrate" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">B</span>The whole trip feels like you are fighting to have a good time instead of just having one</label>
+        <label class="quiz-option" data-instinct="chill"><input type="radio" name="q0" value="chill" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">C</span>Being on someone else's schedule with no downtime</label>
+        <label class="quiz-option" data-instinct="explore"><input type="radio" name="q0" value="explore" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">D</span>Staying in one place the entire time with nothing new to see</label>
       </div>
       <div class="quiz-nav">
-        <button class="quiz-btn-back" onclick="prevQuestion()">← Back</button>
-        <button class="quiz-btn-next" disabled onclick="nextQuestion()">Next →</button>
+        <button type="button" class="quiz-btn-back" onclick="prevQuestion()"><span aria-hidden="true">← </span>Back</button>
+        <button type="button" class="quiz-btn-next" disabled onclick="nextQuestion()">Next<span aria-hidden="true"> →</span></button>
       </div>
     </div>
 
@@ -101,14 +105,14 @@
     <div class="quiz-card" data-q="4">
       <h2>Pick the trip that sounds most like you:</h2>
       <div class="quiz-options">
-        <div class="quiz-option" data-instinct="celebrate" onclick="selectOption(this)"><span class="opt-letter">A</span>Beach club by day, rooftop bar by night, repeat all week</div>
-        <div class="quiz-option" data-instinct="experience" onclick="selectOption(this)"><span class="opt-letter">B</span>A trip built around something specific, a destination, a moment, an experience worth traveling for</div>
-        <div class="quiz-option" data-instinct="chill" onclick="selectOption(this)"><span class="opt-letter">C</span>Overwater bungalow, spa day, room service, absolute peace</div>
-        <div class="quiz-option" data-instinct="explore" onclick="selectOption(this)"><span class="opt-letter">D</span>A new place, view, or adventure waiting every single day</div>
+        <label class="quiz-option" data-instinct="celebrate"><input type="radio" name="q0" value="celebrate" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">A</span>Beach club by day, rooftop bar by night, repeat all week</label>
+        <label class="quiz-option" data-instinct="experience"><input type="radio" name="q0" value="experience" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">B</span>A trip built around something specific, a destination, a moment, an experience worth traveling for</label>
+        <label class="quiz-option" data-instinct="chill"><input type="radio" name="q0" value="chill" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">C</span>Overwater bungalow, spa day, room service, absolute peace</label>
+        <label class="quiz-option" data-instinct="explore"><input type="radio" name="q0" value="explore" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">D</span>A new place, view, or adventure waiting every single day</label>
       </div>
       <div class="quiz-nav">
-        <button class="quiz-btn-back" onclick="prevQuestion()">← Back</button>
-        <button class="quiz-btn-next" disabled onclick="nextQuestion()">Next →</button>
+        <button type="button" class="quiz-btn-back" onclick="prevQuestion()"><span aria-hidden="true">← </span>Back</button>
+        <button type="button" class="quiz-btn-next" disabled onclick="nextQuestion()">Next<span aria-hidden="true"> →</span></button>
       </div>
     </div>
 
@@ -116,38 +120,36 @@
     <div class="quiz-card" data-q="5">
       <h2>Someone asks you to describe your ideal travel crew. You say:</h2>
       <div class="quiz-options">
-        <div class="quiz-option" data-instinct="explore" onclick="selectOption(this)"><span class="opt-letter">A</span>People who are down to wander and see where the day takes them</div>
-        <div class="quiz-option" data-instinct="chill" onclick="selectOption(this)"><span class="opt-letter">B</span>People who don't need a packed schedule to have a good time</div>
-        <div class="quiz-option" data-instinct="experience" onclick="selectOption(this)"><span class="opt-letter">C</span>People who want to come back saying they did something they'll never forget</div>
-        <div class="quiz-option" data-instinct="celebrate" onclick="selectOption(this)"><span class="opt-letter">D</span>People who bring the energy no matter where we end up</div>
+        <label class="quiz-option" data-instinct="explore"><input type="radio" name="q0" value="explore" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">A</span>People who are down to wander and see where the day takes them</label>
+        <label class="quiz-option" data-instinct="chill"><input type="radio" name="q0" value="chill" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">B</span>People who don't need a packed schedule to have a good time</label>
+        <label class="quiz-option" data-instinct="experience"><input type="radio" name="q0" value="experience" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">C</span>People who want to come back saying they did something they'll never forget</label>
+        <label class="quiz-option" data-instinct="celebrate"><input type="radio" name="q0" value="celebrate" onchange="selectOption(this.closest('.quiz-option'))"><span class="opt-letter">D</span>People who bring the energy no matter where we end up</label>
       </div>
       <div class="quiz-nav">
-        <button class="quiz-btn-back" onclick="prevQuestion()">← Back</button>
-        <button class="quiz-btn-next" disabled onclick="showEmailCapture()">See My Results →</button>
+        <button type="button" class="quiz-btn-back" onclick="prevQuestion()"><span aria-hidden="true">← </span>Back</button>
+        <button type="button" class="quiz-btn-next" disabled onclick="showEmailCapture()">See My Results<span aria-hidden="true"> →</span></button>
       </div>
     </div>
 
     <!-- EMAIL CAPTURE -->
     <div class="quiz-email-card" id="emailCapture">
-      <h3 class="ec-title">Almost There!</h3>
-      <p class="ec-subtitle">Enter your name and email and you'll receive your results and your free guide shortly!</p>
+      <h2 class="ec-title">Almost There!</h2>
+      <p class="ec-subtitle">Enter your name and email and you'll receive your results and your free guide shortly! All fields are required.</p>
       <form id="resultsForm" onsubmit="handleResultsSubmit(event)">
-        <input type="text" id="ecFirstName" placeholder="First Name" required autocomplete="given-name">
-        <input type="text" id="ecLastName" placeholder="Last Name" required autocomplete="family-name">
-        <input type="email" id="ecEmail" placeholder="Email" required autocomplete="email">
+        <label class="ec-label" for="ecFirstName">First Name</label>
+        <input type="text" id="ecFirstName" required autocomplete="given-name">
+        <label class="ec-label" for="ecLastName">Last Name</label>
+        <input type="text" id="ecLastName" required autocomplete="family-name">
+        <label class="ec-label" for="ecEmail">Email</label>
+        <input type="email" id="ecEmail" required autocomplete="email">
         <button type="submit" class="ec-submit" id="ecSubmitBtn">Get My Results!</button>
       </form>
-      <!-- <div id="ml-form-leisureTraveler" class="ml-form-wrapper" style="display:none;"><div class="ml-embedded" data-form="GGtjKQ"></div></div>
-      <div id="ml-form-adventureSeeker" class="ml-form-wrapper" style="display:none;"><div class="ml-embedded" data-form="G6zRUp"></div></div>
-      <div id="ml-form-explorer" class="ml-form-wrapper" style="display:none;"><div class="ml-embedded" data-form="dn3QoB"></div></div>
-      <div id="ml-form-balancedTraveler" class="ml-form-wrapper" style="display:none;"><div class="ml-embedded" data-form="7HvKQ1"></div></div>
-      <div id="ml-form-magicMaker" class="ml-form-wrapper" style="display:none;"><div class="ml-embedded" data-form="zmPyLy"></div></div> -->
     </div>
 
     <!-- RESULT -->
     <div class="quiz-result" id="quizResult">
       <div class="result-label">Your Travel Personality</div>
-      <div class="result-name" id="resultName"></div>
+      <h2 class="result-name" id="resultName"></h2>
       <div class="result-desc" id="resultDesc"></div>
 
       <p class="result-inbox">Check your inbox (or spam). Your freebie is on its way!</p>
@@ -214,20 +216,29 @@
   const totalQ = 6;
   let pendingResultKey = null;
 
+  function moveFocus(el) {
+    if (!el) return;
+    el.setAttribute('tabindex', '-1');
+    el.focus({ preventScroll: true });
+  }
+
   function startQuiz() {
+    document.querySelectorAll('.quiz-option input').forEach(i => i.checked = false);
     document.getElementById('quizIntro').style.display = 'none';
     document.getElementById('quizProgress').style.display = 'block';
     showQuestion(0);
   }
 
   function showQuestion(index) {
-    document.querySelectorAll('.quiz-card').forEach(c => c.classList.remove('active'));
-    document.querySelectorAll('.quiz-card')[index].classList.add('active');
+    const cards = document.querySelectorAll('.quiz-card');
+    cards.forEach(c => c.classList.remove('active'));
+    cards[index].classList.add('active');
     currentQ = index;
     const pct = (index / totalQ) * 100;
     document.getElementById('progressFill').style.width = pct + '%';
     document.getElementById('progressLabel').textContent = `Question ${index + 1} of ${totalQ}`;
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    moveFocus(cards[index].querySelector('h2'));
   }
 
   function selectOption(el) {
@@ -257,12 +268,14 @@
   }
 
   function showEmailCapture() {
-  document.querySelectorAll('.quiz-card').forEach(c => c.classList.remove('active'));
-  document.getElementById('quizProgress').style.display = 'none';
-  pendingResultKey = calculateResult();
-  document.getElementById('emailCapture').classList.add('active');
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
+    document.querySelectorAll('.quiz-card').forEach(c => c.classList.remove('active'));
+    document.getElementById('quizProgress').style.display = 'none';
+    pendingResultKey = calculateResult();
+    const capture = document.getElementById('emailCapture');
+    capture.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    moveFocus(capture.querySelector('h1, h2, h3') || capture);
+  }
 
   function handleResultsSubmit(event) {
     event.preventDefault();
@@ -294,6 +307,7 @@
         submitBtn.disabled = false;
         submitBtn.textContent = 'Get My Results!';
         alert('Something went wrong. Please try again.');
+        submitBtn.focus();
       }
     })
     .catch(error => {
@@ -301,6 +315,7 @@
       submitBtn.disabled = false;
       submitBtn.textContent = 'Get My Results!';
       alert('Something went wrong. Please try again.');
+      submitBtn.focus();
     });
   }
 
@@ -310,6 +325,7 @@
     document.getElementById('resultDesc').innerHTML = result.desc;
     document.getElementById('quizResult').classList.add('active');
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    moveFocus(document.getElementById('resultName'));
   }
 
 
