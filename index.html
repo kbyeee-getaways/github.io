@@ -125,23 +125,30 @@
 </section>
 
 <!-- TICKER -->
-<div id="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <span class="ticker-item"><span class="ticker-dot"></span>Solo Adventures</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Couples Vacations</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Group Getaways</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Cruises</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Destination Weddings</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Honeymoons</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Social Media Trips</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Solo Adventures</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Couples Vacations</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Group Getaways</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Cruises</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Destination Weddings</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Honeymoons</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Social Media Trips</span>
+<div id="ticker">
+  <div class="ticker-window">
+    <div class="ticker-track" id="tickerTrack">
+      <ul class="ticker-list">
+        <li class="ticker-item"><span class="ticker-dot"></span>Solo Adventures</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Couples Vacations</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Group Getaways</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Cruises</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Destination Weddings</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Honeymoons</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Social Media Trips</li>
+      </ul>
+      <ul class="ticker-list" aria-hidden="true">
+        <li class="ticker-item"><span class="ticker-dot"></span>Solo Adventures</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Couples Vacations</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Group Getaways</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Cruises</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Destination Weddings</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Honeymoons</li>
+        <li class="ticker-item"><span class="ticker-dot"></span>Social Media Trips</li>
+      </ul>
+    </div>
   </div>
+  <button type="button" class="ticker-btn" id="tickerBtn" aria-label="Pause banner">Pause</button>
 </div>
 
 <!-- MEET BRANDI -->
@@ -658,6 +665,15 @@ if (carousel) {
   }, 1500);
   }); // end DOMContentLoaded
 
+  // Ticker pause button
+  const tickerTrack = document.getElementById('tickerTrack');
+  const tickerBtn = document.getElementById('tickerBtn');
+  tickerBtn.addEventListener('click', () => {
+    const paused = tickerTrack.classList.toggle('paused');
+    tickerBtn.textContent = paused ? 'Play' : 'Pause';
+    tickerBtn.setAttribute('aria-label', paused ? 'Play banner' : 'Pause banner');
+  });
+
   //Subcribe Form - DIY
   const nlForm = document.getElementById('newsletterForm');
   const nlStatus = document.getElementById('nlStatus');
@@ -676,7 +692,7 @@ if (carousel) {
           email: document.getElementById('nlEmail').value.trim(),
           firstname: document.getElementById('nlName').value.trim(),
           lastname: '',
-          groupId: 'YOUR_NEWSLETTER_GROUP_ID'
+          groupId: 'dJ1w42'
         })
       });
       const data = await res.json();
