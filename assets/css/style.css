@@ -195,7 +195,7 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
 
 /* ─── SUBSCRIBE FORM ─── */
 .nl-form { text-align: left; }
-.nl-form label { display: block; font-size: .82rem; font-weight: 600; color: var(--ink-2); margin-bottom: 6px; }
+.nl-form .cf-label { display: block; margin-bottom: 6px; }
 .nl-form input { width: 100%; box-sizing: border-box; padding: 11px 14px; margin-bottom: 14px; border: 1px solid #857885; border-radius: 8px; font: inherit; }
 .nl-form button { width: 100%; padding: 14px; border: 0; border-radius: 50px; background: var(--purple); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
 
@@ -775,6 +775,7 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
   font-size: .9rem; color: var(--ink); background: var(--surface);
   outline: none; transition: border-color .2s; width: 100%;
 }
+.cf-input { border-color: #857885; }
 .cf-input:focus { border-color: var(--purple); }
 .cf-input::placeholder { color: var(--ink-3); }
 .cf-textarea { min-height: 130px; resize: vertical; }
