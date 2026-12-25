@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="../assets/css/style.css"/>
 </head>
 <body style="background: var(--purple-pale);">
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <header id="nav">
   <div class="nav-inner">
@@ -41,6 +42,8 @@
   <a href="/#contact" onclick="closeMobile()">Contact</a>
 </nav>
 
+<main id="main" tabindex="-1">
+
   <div class="review-hero">
     <span class="eyebrow">I'm Listening</span>
     <h1>Spill the <em>Tea!</em></h1>
@@ -52,6 +55,7 @@
     <iframe src="https://www.cognitoforms.com/f/mgETcQFq-UG70Dztg30efw/2" allow="payment" style="border:0;width:100%;"></iframe>
     <script src="https://www.cognitoforms.com/f/iframe.js"></script>
   </div>
+</main>
 
 <!-- FOOTER -->
 <footer>
@@ -68,30 +72,13 @@
   <p style="margin-top:8px;font-size:.75rem;">
     <a href="https://drive.google.com/file/d/10eOUFTT8w2oSgYOZ9plQVgYR1DO-dkcG/view" target="_blank" rel="noopener">Terms &amp; Conditions</a>
     &nbsp;&middot;&nbsp;
-    <a href="https://www.kbyeeegetaways.com/privacy/" rel="noopener">Privacy Policy</a>
+    <a href="/privacy/" rel="noopener">Privacy Policy</a>
+    &nbsp;&middot;&nbsp;
+    <a href="/accessibility/">Accessibility</a>
   </p>
 </footer>
 
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const nav = document.getElementById('nav');
-    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40), { passive: true });
-    const hamburger = document.getElementById('hamburger');
-    const mobileNav = document.getElementById('mobileNav');
-    hamburger.addEventListener('click', () => {
-      const open = mobileNav.classList.toggle('open');
-      hamburger.classList.toggle('open', open);
-      hamburger.setAttribute('aria-expanded', String(open));
-      document.body.style.overflow = open ? 'hidden' : '';
-    });
-    window.closeMobile = function() {
-      mobileNav.classList.remove('open');
-      hamburger.classList.remove('open');
-      hamburger.setAttribute('aria-expanded', 'false');
-      document.body.style.overflow = '';
-    };
-  });
-</script>
+<script src="/assets/js/menu.js"></script>
   
 </body>
 </html>
