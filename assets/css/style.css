@@ -37,7 +37,7 @@ a { color: inherit; text-decoration: none; }
   text-transform: uppercase; color: var(--purple); margin-bottom: 14px;
 }
 .eyebrow::before { content: ''; width: 18px; height: 2px; background: var(--green); border-radius: 2px; flex-shrink: 0; }
-.eyebrow-light { color: rgba(255,255,255,.5); }
+.eyebrow-light { color: rgba(255,255,255,.75); }
 .eyebrow-light::before { background: var(--green-lt); }
 
 h1, h2 { font-family: 'Fraunces', serif; line-height: 1.08; letter-spacing: -.02em; }
@@ -194,7 +194,7 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
 }
 
 /* ─── SUBSCRIBE FORM ─── */
-.nl-form { text-align: left; margin-top: 14px; }
+.nl-form { text-align: left; margin-top: 24px; }
 .nl-form .cf-label { display: block; margin-bottom: 6px; }
 .nl-form input { width: 100%; box-sizing: border-box; padding: 11px 14px; margin-bottom: 14px; border: 1px solid #857885; border-radius: 8px; font: inherit; }
 .nl-form button { width: 100%; padding: 12px; border: 2px solid var(--purple); border-radius: 50px; background: var(--purple); color: #fff; font: inherit; font-weight: 600; cursor: pointer; transition: background .2s, color .2s, transform .2s; }
@@ -531,8 +531,7 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
 }
 .services-header { margin-bottom: 48px; }
 .services-header h2 { color: #fff; margin-bottom: 10px; }
-.services-header p { font-size: .9rem; color: rgba(255,255,255,.5); max-width: 420px; line-height: 1.6; }
-
+.services-header p { font-size: .9rem; color: rgba(255,255,255,.75); max-width: 420px; line-height: 1.6; }
 .services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .service-card {
   background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.09);
@@ -550,7 +549,7 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
 .service-card:hover::after { transform: scaleX(1); }
 .sc-icon { font-size: 2.4rem; margin-bottom: 20px; }
 .service-card h3 { color: #fff; margin-bottom: 12px; }
-.service-card p { font-size: .88rem; color: rgba(255,255,255,.55); line-height: 1.7; margin-bottom: 28px; flex: 1; }
+.service-card p { font-size: .88rem; color: rgba(255,255,255,.75); line-height: 1.7; margin-bottom: 28px; flex: 1; }
 .sc-cta { font-size: .78rem; font-weight: 600; color: var(--green-lt); letter-spacing: .8px; text-transform: uppercase; display: flex; align-items: center; gap: 6px; }
 .sc-cta::after { content: '→'; transition: transform .2s; }
 .service-card:hover .sc-cta::after { transform: translateX(4px); }
@@ -691,9 +690,9 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
 }
 .cta-band-text { position: relative; z-index: 1; }
 .cta-band-text h2 { color: #fff; margin-bottom: 10px; }
-.cta-band-text p { font-size: .93rem; color: rgba(255,255,255,.58); max-width: 480px; line-height: 1.65; }
+.cta-band-text p { font-size: .93rem; color: rgba(255,255,255,.75); max-width: 480px; line-height: 1.65; }
 .cta-band-action { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; flex-shrink: 0; padding-top: 16px; }
-.cta-band-sub { font-size: .72rem; color: rgba(255,255,255,.35); }
+.cta-band-sub { font-size: .72rem; color: rgba(255,255,255,.75); }
 
 /* ─── RESOURCES ─── */
 #resources { padding: 64px 0; background: var(--purple-pale); }
@@ -878,7 +877,7 @@ footer p { font-size: .82rem; line-height: 1.9; }
   gap: 4px 20px; margin: 14px auto; font-size: .8rem;
 }
 .footer-brand-text { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.1rem; color: var(--purple-pale); white-space: nowrap;}
-.footer-hours .h-day { color: rgba(255,255,255,.6); white-space: nowrap; padding: 2px 0; }
+.footer-hours .h-day { color: rgba(255,255,255,.8); white-space: nowrap; padding: 2px 0; }
 .footer-hours .h-time { font-weight: 500; color: #fff; padding: 2px 0; }
 footer a { color: rgba(255,255,255,.85); transition: color .2s; }
 footer a:hover { color: #fff; }
