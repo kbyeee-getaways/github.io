@@ -83,6 +83,7 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
 .quiz-option:focus-within { outline: 3px solid #6b196b; outline-offset: 2px; }
 [tabindex="-1"]:focus { outline: none; }
 .quiz-body { min-height: 100vh; display: flex; flex-direction: column; }
+.quiz-body > main { flex: 1; }
 .quiz-page { max-width: 600px; margin: 0 auto; padding: 40px 20px 60px; width: 100%; flex: 1; }
 .quiz-intro { text-align: center; margin-bottom: 40px; }
 .quiz-intro h1 { font-family: 'Fraunces', serif; font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 900; color: var(--purple-dk); line-height: 1.1; letter-spacing: -.02em; margin-bottom: 14px; }
@@ -861,15 +862,15 @@ h3 { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.5rem); font
   text-align: left;
 }
 
-/* ─── PRIVACY ─── */
-.privacy-wrap { max-width: 720px; margin: 0 auto; padding: 120px 24px 80px; } 
-.privacy-wrap h1 { color: var(--purple-dk); margin-bottom: 12px; }
-.privacy-updated { font-size: 13px; color: var(--text-muted); margin-bottom: 40px; }
-.privacy-wrap h2 { color: var(--green-dk); font-size: 1.1rem; margin: 32px 0 8px; }
-.privacy-wrap p { font-size: 15px; line-height: 1.75; color: var(--text-muted); margin-bottom: 16px; }
-.privacy-wrap ul { padding-left: 20px; margin-bottom: 16px; }
-.privacy-wrap ul li { font-size: 15px; line-height: 1.75; color: var(--text-muted); margin-bottom: 6px; }
-.privacy-wrap a { color: var(--purple); }
+/* ─── PRIVACY & ACCESSIBILITY ─── */
+.statement-wrap { max-width: 720px; margin: 0 auto; padding: 120px 24px 80px; } 
+.statement-wrap h1 { color: var(--purple-dk); margin-bottom: 12px; font-size: clamp(1.4rem, 7vw, 3.5rem); }
+.statement-updated { font-size: 13px; color: var(--text-muted); margin-bottom: 40px; }
+.statement-wrap h2 { color: var(--green-dk); font-size: 1.1rem; margin: 32px 0 8px; }
+.statement-wrap p { font-size: 15px; line-height: 1.75; color: var(--text-muted); margin-bottom: 16px; }
+.statement-wrap ul { padding-left: 20px; margin-bottom: 16px; }
+.statement-wrap ul li { font-size: 15px; line-height: 1.75; color: var(--text-muted); margin-bottom: 6px; }
+.statement-wrap a { color: var(--purple); }
 
 /* ─── FOOTER ─── */
 footer { background: #0e5c80; color: #fff; text-align: center; padding: 40px 5% 32px; }
