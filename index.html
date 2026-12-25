@@ -600,9 +600,11 @@ if (carousel) {
     prevBtn.style.background = atStart ? '#ccc' : 'var(--purple)';
     prevBtn.style.cursor = atStart ? 'default' : 'pointer';
     prevBtn.style.pointerEvents = atStart ? 'none' : 'auto';
+    prevBtn.setAttribute('aria-disabled', String(atStart));
     nextBtn.style.background = atEnd ? '#ccc' : 'var(--purple)';
     nextBtn.style.cursor = atEnd ? 'default' : 'pointer';
     nextBtn.style.pointerEvents = atEnd ? 'none' : 'auto';
+    nextBtn.setAttribute('aria-disabled', String(atEnd));
   };
   prevBtn.addEventListener('click', () => { carousel.scrollBy({ left: -scrollAmount, behavior: 'smooth' }); setTimeout(updateArrows, 300); });
   nextBtn.addEventListener('click', () => { carousel.scrollBy({ left: scrollAmount, behavior: 'smooth' }); setTimeout(updateArrows, 300); });

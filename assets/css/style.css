@@ -960,3 +960,9 @@ footer a:hover { color: #fff; }
   .diy-grid { grid-template-columns: repeat(2, 1fr); }
   .review-hero { margin-top: 20px; }
 }
+
+
+.ec-label { display: block; text-align: left; font-size: .82rem; font-weight: 600; color: var(--ink-2); margin-bottom: 6px; }
+#resultsForm input { border-color: #857885; }
+.ec-submit:hover { background-color: var(--green-dk); }
+.pref-footer { color: var(--green-dk); }
